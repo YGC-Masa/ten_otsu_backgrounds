@@ -1,7 +1,8 @@
 {
   "source_repository": "https://github.com/YGC-Masa/ten_otsu",
   "source_commit": "8f3060450c8fe6ba8f7ac7550c9bd5571fff40da",
-  "status": "copied_source_retained",
+  "status": "mixed_migrated_and_reference_drafts",
+  "source_note": "source_repository and source_commit describe migrated entries without an individual source; reference_draft entries originate as newly generated images and are not catalog registrations.",
   "assets": [{
     "landmark_id": "LM-112",
     "background_id": "BG-239",
@@ -29,5 +30,17 @@
     "landmark_id": "LM-082", "background_id": "BG-187", "catalog_key": "aonami_megaseapark_entrance_night",
     "path": "images/assets/bg/bg_aonami_megaseapark_entrance_night.webp", "source_commit": "fff6b7610e7292fa8a76be461049448d964a4bf6",
     "bytes": 225722, "sha256": "34c68013ec525d07d1d1d84923321c0b9573b3bb5172c8b373f6c8fdfdb6fe33"
+  }, {
+    "landmark_id": "LM-113", "background_id": "BG-240", "path": "images/assets/bg/bg_koreichi_exterior_day.webp", "bytes": 488486,
+    "sha256": "d227e973bbbfc5345753a33d0dfbdd851bbbe71a38279d8a947c350bd0a04d42", "status": "reference_draft_catalog_not_registered"
+  }, {
+    "landmark_id": "LM-113", "background_id": "BG-241", "path": "images/assets/bg/bg_koreichi_interior_day.webp", "bytes": 325482,
+    "sha256": "cc6ed3432878f21088077fad43e97065e8f5da74d98d14233eca75aa2486fb4f", "status": "reference_draft_catalog_not_registered"
+  }, {
+    "landmark_id": "LM-114", "background_id": "BG-242", "path": "images/assets/bg/bg_star_bakers_exterior_day.webp", "bytes": 501974,
+    "sha256": "3a98cb992772868a3486345fd01d0dd50bc46838991c47dad36beb55d9017d7e", "status": "reference_draft_catalog_not_registered"
+  }, {
+    "landmark_id": "LM-114", "background_id": "BG-243", "path": "images/assets/bg/bg_star_bakers_interior_day.webp", "bytes": 487584,
+    "sha256": "7537c3c407d67ef9dda4e79ed23b9c5aa79e44029b5f8276127a1a66175bc303", "status": "reference_draft_catalog_not_registered"
   }]
 }
