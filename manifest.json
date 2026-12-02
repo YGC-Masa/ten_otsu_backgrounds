@@ -46,5 +46,9 @@
     "landmark_id": "LM-114", "background_id": "BG-244", "path": "images/assets/bg/bg_star_bakers_exterior_evening.webp", "bytes": 562172,
     "sha256": "ef212b3c3deecdfcdbe9b4cb04617fc0f9364448434bd0bbaa9e887e95261adb", "status": "reference_draft_catalog_not_registered",
     "reference_background_id": "BG-242", "time": "evening", "note": "店頭昼背景を参照した夕方差分案。採否・実画面未確認。"
+  }, {
+    "landmark_id": "LM-005", "space_id": "SPACE-HIYORIZAKA-STATION", "background_id": "BG-245", "path": "images/assets/bg/bg_hiyorizaka_station_spring_morning.webp", "bytes": 516916,
+    "sha256": "28cb708e4e8d8097db7575f986a2848a3ed00d82cc778f5f0cc7834dd7565f0c", "status": "reference_draft_catalog_not_registered",
+    "reference_background_id": "BG-009", "season": "spring", "time": "morning", "note": "駅前の既存朝画像を参照した桜の季節差分案。採否・実画面未確認。"
   }]
 }
