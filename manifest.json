@@ -42,5 +42,9 @@
   }, {
     "landmark_id": "LM-114", "background_id": "BG-243", "path": "images/assets/bg/bg_star_bakers_interior_day.webp", "bytes": 487584,
     "sha256": "7537c3c407d67ef9dda4e79ed23b9c5aa79e44029b5f8276127a1a66175bc303", "status": "reference_draft_catalog_not_registered"
+  }, {
+    "landmark_id": "LM-114", "background_id": "BG-244", "path": "images/assets/bg/bg_star_bakers_exterior_evening.webp", "bytes": 562172,
+    "sha256": "ef212b3c3deecdfcdbe9b4cb04617fc0f9364448434bd0bbaa9e887e95261adb", "status": "reference_draft_catalog_not_registered",
+    "reference_background_id": "BG-242", "time": "evening", "note": "店頭昼背景を参照した夕方差分案。採否・実画面未確認。"
   }]
 }
